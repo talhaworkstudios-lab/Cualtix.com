@@ -1,8 +1,0 @@
-Copy all your images into this folder with these exact names:
-Icon-Goat.png
-Logo 1.jpg ... Logo 5.jpg
-Banner 1.jpg ... Banner 5.jpg
-SMP 1.jpg, SMP 2.png, SMP 3.png, SMP 4.png, SMP 5.jpg
-BS 1.png, BS 2.jpeg, BS 3.png, BS 4.png, BS 5.jpeg
-HBD 1.jpeg ... HBD 5.jpeg
-BI 1.png, BI 2.png, BI 3.jpeg, BI 4.jpeg, BI 5.jpeg
